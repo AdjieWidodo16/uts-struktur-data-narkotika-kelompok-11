@@ -169,6 +169,8 @@ Build dan perbaikan:
 - Hasil filter dan pencarian terakhir tidak direset setelah tambah dan hapus, sehingga bisa menampilkan data usang. Diperbaiki di `9f7673a`.
 - Pesan error kosong tidak informatif. Sekarang menampilkan nama exception, diperbaiki di `8d29ee5`.
 
+### UAS 
+
 ## Adinda
 
 ### Issue yang dikerjakan
